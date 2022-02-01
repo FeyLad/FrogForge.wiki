@@ -10,7 +10,7 @@ It's currently work-in-progress, and written for Frog Forge version 0.5.8.5.
 ## Getting started
 Simply download `FrogForge.zip` (not the Gameless version) from the Releases page and open `FrogForge.exe`. It should look something like this:
 
-![Main menu](https://github.com/GurLad/FrogForge/blob/master/FrogForge/WikiImages/MainMenu.png)
+![Main menu](https://github.com/GurLad/FrogForge/blob/master/WikiImages/MainMenu.png)
 
 I will be using a zoom amount of 2 and dark mode through this tutorial, but you can always change that in the Preferences.
 
