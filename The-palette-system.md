@@ -1,0 +1,30 @@
+# The palette system
+
+The palette system in Frogman Magmaborn is heavily inspired by the one in the original NES, but it isn’t entirely accurate, ignoring multiple restrictions.
+## Internal image files
+All palettes have exactly 4 colours. Internally, all image files use the same four colours (see below), and are coloured on the fly in-game using a shader.
+
+![Colouring example](https://github.com/GurLad/FrogForge/blob/master/WikiImages/1.1.Ex1Alt.png)
+
+*Colouring example. Every single image file in Frogman Magmaborn uses these greyscale colours.*
+
+In addition, all image file sizes are multiples of 8 pixels (usually 16x16 pixels).
+## Available colours
+Frogman Magmaborn uses the same colours as the NES:
+
+![All colours](https://github.com/GurLad/FrogForge/blob/master/WikiImages/1.1.AllColours.png)
+
+## The palette system
+All in-game graphics are divided into sprites and backgrounds, like the NES:
+### Backgrounds
+Background palettes have no transparency, and always use black as one of the colours. Background graphics are almost always stationary and are placed on an 8x8 pixels grid. However, each “tile” can use a different palette.
+
+![Backgrounds example](https://github.com/GurLad/FrogForge/blob/master/WikiImages/1.1.Ex2Alt.png)
+
+*Some in-game backgrounds. Notice how different tiles use different palettes.*
+### Sprites
+Sprite palettes have a transparent colour instead of a fourth colour. In addition, in Frogman Magmaborn, sprites also always use black as one of the colours. Sprites are used for all moving graphics, all text, and more. There is no limit on the number of sprites per scanline.
+
+![Sprites example](https://github.com/GurLad/FrogForge/blob/master/WikiImages/1.1.Ex3.png)
+
+*A map with all background graphics removed. As you can see, most graphics are sprites.*
