@@ -17,7 +17,7 @@ I will be using a zoom amount of 2 and dark mode through this tutorial, but you 
 
 ## Table of contents
 * Introduction - Frogman Magmaborn mechanics (TBA):
-  * The palette system
+  * [[The palette system]]
   * The stats system
   * The level system
   * The event system
