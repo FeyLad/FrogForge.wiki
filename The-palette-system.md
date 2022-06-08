@@ -8,6 +8,12 @@ All palettes have exactly 4 colours. Internally, all image files use the same fo
 
 *Colouring example. Every single image file in Frogman Magmaborn uses these greyscale colours.*
 
+For transparent images (aka sprites – more on that below), the dark-grey colour is replaced with transparency.
+ 
+![Sprite colouring example](https://github.com/GurLad/FrogForge/blob/master/WikiImages/1.1.Ex1.1Alt.png)
+
+*Sprite colouring example.*
+
 In addition, all image file sizes are multiples of 8 pixels (usually 16x16 pixels).
 ## Available colours
 Frogman Magmaborn uses the same colours as the NES:
@@ -28,3 +34,10 @@ Sprite palettes have a transparent colour instead of a fourth colour. In additio
 ![Sprites example](https://github.com/GurLad/FrogForge/blob/master/WikiImages/1.1.Ex3.png)
 
 *A map with all background graphics removed. As you can see, most graphics are sprites.*
+
+## In-game palettes
+During battles, all sprite palettes are used for units (three team palettes and one palette for inactive units), while the background palettes are split evenly between tile-set palettes and portrait palettes.
+ 
+![In game example](https://github.com/GurLad/FrogForge/blob/master/WikiImages/1.1.InGame.png)
+
+*A sample state of the 8 palettes during a battle.*
