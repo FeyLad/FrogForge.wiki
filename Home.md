@@ -39,7 +39,7 @@ I will be using a zoom amount of 2 and dark mode through this tutorial, but you 
     * The CG editor
   * Running & testing
 * Eventing documentations (TBA):
-  * Identifiers
-  * Requirements
+  * [[Identifiers]]
+  * [[Requirements]]
   * Demands
   * Commands
