@@ -9,7 +9,12 @@ This wiki will contain:
 It's currently work-in-progress, and written for Frog Forge version 0.5.8.5.
 
 ## Getting started
-Simply download `FrogForge.zip` (not the Gameless version) from the Releases page and open `FrogForge.exe`. It should look something like this:
+There are three ways to launch Frog Forge:
+ - In the Steam version, select `Launch Frog Forge (modding tool)` when pressing Play.
+ - You can download `FrogForge.zip` (not the Gameless version) from the [Releases page](https://github.com/GurLad/FrogForge/releases) and open `FrogForge.exe` to use it without Steam and the base game.
+ - Lastly, you can clone Frogman Magmaborn's source code and either build Frog Forge as well or download `FrogForgeGameless.zip` from the [Releases page](https://github.com/GurLad/FrogForge/releases). This option requires installing Unity, and isn't recommended unless you want to edit Frogman Magmaborn's source code as well.
+
+After launching it, it should look something like this:
 
 ![Main menu](https://github.com/GurLad/FrogForge/blob/master/WikiImages/MainMenu.png)
 
@@ -36,8 +41,12 @@ I will be using a zoom amount of 2 and dark mode through this tutorial, but you 
   * Events:
     * The Map editor, part 4 - events
     * The Conversation editor
+  * Finishing touches:
     * The CG editor
-  * Running & testing
+    * The Music editor
+    * Editing the game settings
+    * Using the debug options
+    * Exporting the project
 * Eventing documentations (TBA):
   * [[Identifiers]]
   * [[Requirements]]
