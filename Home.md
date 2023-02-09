@@ -24,7 +24,7 @@ I will be using a zoom amount of 2 and dark mode through this tutorial, but you 
 * Introduction - Frogman Magmaborn mechanics (TBA):
   * [[The palette system]]
   * [[The stats system]]
-  * The level system
+  * [[The level system]]
   * The event system
 * Tutorial - Creating a complete Gravity Banana mod (TBA):
   * Getting started
