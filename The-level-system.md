@@ -7,7 +7,7 @@ Generally, levels in Frogman Magmaborn are structured like this:
 3. Select a semi-random **map** matching both the level metadata and the selected conversation.
 4. Play the pre-battle part of the selected conversation.
 5. Begin the battle.
-6. If the player loses (the `:lose:` command gets called – more on commands in [[the event system]]), show the Game Over screen and return to the menu.
+6. If the player loses (the `:lose:` command gets called – more on commands in [[the conversation system]]), show the Game Over screen and return to the menu.
 7. If the player wins (finishes the map objective or the `:win:` command gets called):
     1. Play the post-battle part of the selected conversation.
     2. Show the level-up screen.
@@ -37,7 +37,7 @@ After filtering all conversations, the game will select the conversation with th
 
 *The same conversation inside the game.*
 
-A more detailed explanation of conversations and all their different parts is available in the [[relevant tutorial]]. [[The event system]] is also important for understanding them.
+A more detailed explanation of conversations and all their different parts is available in the [[relevant tutorial]]. [[The conversation system]] is also important for understanding them.
 ## The selected map
 Maps are where the level actually takes place. Maps define the terrain, the objective, and all the units in the level, and are directly tied to the level number: every map can only appear in one specific level number.
 
